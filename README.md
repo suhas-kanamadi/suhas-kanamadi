@@ -10,9 +10,9 @@ I'm drawn to problems where correctness is the hard part rather than throughput 
 
 ### Projects
 
-**[OverlayFS-Lite](https://github.com/suhas-kanamadi/OverlayFS-Lite)** &nbsp;·&nbsp; C++17, FUSE
-
-A userspace union filesystem that merges a read-only lower layer and a writable upper layer into one mount point. Implements copy-on-write promotion at `open()` and `.wh.` whiteout markers for deletion over immutable storage — the same mechanics behind Docker's layered images. Built with three others; I worked on the copy-on-write and whiteout layers.
+- **[Streaming LLM Gateway](https://github.com/suhas-kanamadi/llm-gateway)** · [Live Demo](https://rxgtf4bv2ytmgyo54anhp7.streamlit.app)  
+OpenAI-compatible SSE streaming gateway built with FastAPI. Features FAISS HNSW semantic caching (**0.89 ms** lookups at 1M vectors, **59.55x** speedup vs. linear scan), atomic Redis Lua token-bucket rate limiting, pre-token Groq-to-Ollama failover, and async Redpanda/Prometheus/Grafana telemetry. Load-tested at **47.9 req/s** (71.9 ms median latency) in k6.  
+*Python · FastAPI · FAISS · Redis · Redpanda · Prometheus · Grafana*
 
 **[distributed-resume-ranking-pipeline](https://github.com/suhas-kanamadi/distributed-resume-ranking-pipeline)** &nbsp;·&nbsp; Python, FastAPI, Kafka, FAISS
 
