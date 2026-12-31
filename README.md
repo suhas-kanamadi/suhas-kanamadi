@@ -5,14 +5,13 @@ systems programming, distributed systems and applied AI.
 
 I'm drawn to problems where correctness is the hard part rather than throughput — filesystems, distributed pipelines, systems whose failure mode is silent rather than loud. Most of what I build starts as "how does this actually work underneath" and ends as a smaller version of the thing.
 
-
 ---
 
 ### Projects
 
-- **[Streaming LLM Gateway](https://github.com/suhas-kanamadi/llm-gateway)** · [Live Demo](https://rxgtf4bv2ytmgyo54anhp7.streamlit.app)  
-OpenAI-compatible SSE streaming gateway built with FastAPI. Features FAISS HNSW semantic caching (**0.89 ms** lookups at 1M vectors, **59.55x** speedup vs. linear scan), atomic Redis Lua token-bucket rate limiting, pre-token Groq-to-Ollama failover, and async Redpanda/Prometheus/Grafana telemetry. Load-tested at **47.9 req/s** (71.9 ms median latency) in k6.  
-*Python · FastAPI · FAISS · Redis · Redpanda · Prometheus · Grafana*
+**[Streaming LLM Gateway](https://github.com/suhas-kanamadi/llm-gateway)** &nbsp;·&nbsp; [Live Demo](https://rxgtf4bv2ytmgyo54anhp7.streamlit.app) &nbsp;·&nbsp; Python, FastAPI, FAISS, Redis, Redpanda
+
+OpenAI-compatible SSE streaming gateway with FAISS HNSW semantic caching (0.89 ms lookups at 1M vectors, 59.55x speedup vs. linear scan), atomic Redis Lua token-bucket rate limiting, pre-token Groq-to-Ollama failover, and async telemetry via Redpanda, Prometheus, and Grafana. Load-tested at 47.9 req/s (71.9 ms median latency) in k6.
 
 **[distributed-resume-ranking-pipeline](https://github.com/suhas-kanamadi/distributed-resume-ranking-pipeline)** &nbsp;·&nbsp; Python, FastAPI, Kafka, FAISS
 
